@@ -1,0 +1,9 @@
+.venv/
+node_modules/
+dataset/
+models/
+outputs/
+__pycache__/
+*.mp4
+*.pth
+*.h5
